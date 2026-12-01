@@ -1,6 +1,6 @@
 (function () {
   var C = window.PL_CONFIG || {};
-  var app = (C.APP_URL || "https://try.prolynk.io").replace(/\/$/, "");
+  var app = (C.APP_URL || "https://demo.prolynk.io").replace(/\/$/, "");
   var incoming = new URLSearchParams(location.search);
   var params = new URLSearchParams();
   var hasUtm = false;

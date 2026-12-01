@@ -8,7 +8,7 @@
  *          Incoming utm_* and ref params always win (copied onto every CTA link).
  */
 window.PL_CONFIG = {
-  APP_URL: "https://try.prolynk.io",
+  APP_URL: "https://demo.prolynk.io",
   CTA_PATH: "/get",
   CTA_DEFAULT_PARAMS: { utm_source: "x", utm_medium: "paid", utm_campaign: "prolynk_site" },
   X_PIXEL_ID: "",
